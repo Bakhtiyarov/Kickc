@@ -1,0 +1,135 @@
+.cate {
+    padding: 90px 0 0;
+    background: #232321;
+}
+
+.cate__titles {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+}
+
+.cate__title {
+    font-weight: 600;
+    font-size: 74px;
+    color: #fff;
+    text-transform: uppercase;
+}
+
+.cate__linkes {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.cate__img {
+    padding: 15px 18px;
+    border-radius: 8px;
+    background: #E7E7E3;
+}
+
+.cate__img-left {
+    background: #858582;
+}
+
+.cate__big {
+    display: flex;
+}
+
+.cate__life {
+    border-top-left-radius: 64px;
+    margin: 64px 0 0 100px;
+    width: 100%;
+    padding: 100px 60px 30px 48px;
+    background: #ECEEF0;
+}
+
+.cate__life-img {
+    margin-left: 150px;
+    background-color: #ECEEF0;
+}
+
+.cate__big-text {
+    margin-top: 40px;
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+}
+
+.cate__big-title {
+    width: min(234px, 100%);
+    text-transform: uppercase;
+    font-weight: 600;
+    font-size: 36px;
+    color: #232321;
+}
+
+.cate__big-img {
+    cursor: pointer;
+    padding: 11px;
+    background: #232321;
+    border-radius: 8px;
+}
+
+.cate__bas {
+    margin-top: 64px;
+    width: 100%;
+    padding: 100px 60px 30px 48px;
+    background: #F6F6F6;
+}
+
+@media (width <=1130px) {
+    .cate__big {
+        flex-direction: column;
+        align-items: end;
+    }
+
+    .cate__life {
+        margin-left: 0;
+        width: min(700px, 100%);
+    }
+
+    .cate__bas {
+        margin-top: 0;
+        width: min(700px, 100%);
+        margin-left: 0;
+    }
+}
+
+@media (width <=780px) {
+
+    .cate__bas,
+    .cate__life {
+        width: min(600px, 100%);
+    }
+}
+
+@media (width <=650px) {
+    .cate__title {
+        font-size: 45px;
+    }
+
+    .cate__bas,
+    .cate__life {
+        width: min(500px, 100%);
+    }
+
+    .cate__big-title {
+        font-size: 25px;
+    }
+}
+
+@media (width <=520px) {
+    .cate__title {
+        font-size: 35px;
+    }
+
+    .cate__bas,
+    .cate__life {
+        width: min(400px, 100%);
+    }
+
+    .cate__life-img {
+        margin-left: 30px;
+    }
+}

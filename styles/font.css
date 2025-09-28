@@ -1,0 +1,29 @@
+@font-face {
+    font-family: 'Rubik';
+    src: url(../fonts/rubik/Rubik-Bold.ttf);
+    font-weight: 700;
+}
+
+@font-face {
+    font-family: 'Rubik';
+    src: url(../fonts/rubik/Rubik-Medium.ttf);
+    font-weight: 500;
+}
+
+@font-face {
+    font-family: 'Rubik';
+    src: url(../fonts/rubik/Rubik-SemiBold.ttf);
+    font-weight: 600;
+}
+
+@font-face {
+    font-family: 'OpenSans';
+    src: url(../fonts/opensans/OpenSans-Regular.ttf);
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: 'OpenSans';
+    src: url(../fonts/opensans/OpenSans-SemiBold.ttf);
+    font-weight: 600;
+}

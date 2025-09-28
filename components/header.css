@@ -1,0 +1,124 @@
+.header {
+    margin: 24px 0 90px;
+}
+
+.header__big-title {
+    text-transform: uppercase;
+    font-weight: 700;
+    font-size: 223.5px;
+    color: #232321;
+}
+
+.header__title-span {
+    color: #4A69E2;
+}
+
+.header__all {
+    position: relative;
+}
+
+.header__banner {
+    width: 100%;
+    min-height: 750px;
+    height: 100%;
+    position: absolute;
+    z-index: -1;
+}
+
+.header__no-txt {
+    position: absolute;
+    transform: rotate(270deg);
+    font-weight: 600;
+    color: #E7E7E3;
+    padding: 24px;
+    background: #232321;
+    border-bottom-left-radius: 16px;
+    border-bottom-right-radius: 16px;
+    top: 170px;
+    left: -84px;
+}
+
+.header__on {
+    display: flex;
+    padding: 0 32px 0 48px;
+}
+
+.header__on-big {
+    width: min(1280px, 100%);
+    margin-top: 360px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header__text {
+    width: min(490px, 100%);
+}
+
+.header__title {
+    font-weight: 600;
+    font-size: 74px;
+    color: #fff;
+}
+
+.header__txt {
+    font-family: 'OpenSans';
+    font-size: 24px;
+    color: #E7E7E3;
+}
+
+.header__button {
+    margin-top: 40px;
+    cursor: pointer;
+    font-weight: 500;
+    font-size: 14px;
+    color: #fff;
+    padding: 15px 32px;
+    background: #4A69E2;
+    border-radius: 8px;
+    border: none;
+}
+
+.header__nike {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+}
+
+@media (width <= 1350px) {
+    .header__big-title {
+        text-align: center;
+        font-size: 150px;
+    }
+}
+
+@media (width <= 920px) {
+    .header__big-title {
+        font-size: 100px;
+    }
+}
+
+@media (width <= 800px) {
+    .header__on-big {
+        margin-top: 60px;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 40px;
+    }
+
+    .header__title {
+        font-size: 45px;
+    }
+}
+
+@media (width <= 620px) {
+    .header__no-txt {
+        display: none;
+    }
+
+    .header__big-title {
+        font-size: 70px;
+    }
+}
